@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <script>
+        let a = 10;
+        let b= 20;
+        if (a > 20 || b > 20) {
+            console.log("return true if atleast one of the condition is true")
+        } else if( a <20 && a==10){
+            console.log("return true if both conditions are true")
+   
+        }else{
+            console.log("dont return any value")
+        }
+
+        let ispasscorrect = true;
+        let isaccountactive = true;
+      
+        if( ispasscorrect && isaccountactive ){
+            console.log("welcome to portal")
+        }
+        
+        let leavebalance = 4;
+        let leaveapp = true;
+         if ( leavebalance >1 && leaveapp){
+            console.log(" approve leave")
+         }
+
+         let height = 1.72;
+         let weight = 50;
+          let bmi = weight / (height * height);
+
+          if ( bmi < 18.5){
+            console.log("under weight");
+          } else if(bmi >= 18.5 && bmi<=24.5 ){
+                        console.log("healthy weight");
+          }else if(bmi >= 24.5 && bmi<=29.5 ){
+             console.log("over weight");
+          } else{
+            console.log("obersity")
+          }
+   
+          let year = 2028;
+          let month = 2;
+          let isleapyear = (year % 4 === 0 && year % 100 !== 0) || year % 400 === 0;
+            
+          let days;
+          if (month === 1 || month === "jan"){
+             days = 31;
+          } else if ( month === 2 || month === "feb"){
+             days= isleapyear ? 29 : 28; 
+          } else if (month === 3 || month === "mar"){
+            days = 31;
+          }else if (month === 4 || month === "apr"){
+            days = 30;
+          }else if (month === 5 || month === "may"){
+            days = 31;
+          }else if (month === 6 || month === "june"){
+            days = 30;
+          }else if (month === 7 || month === "jult"){
+            days = 31;
+          }else if (month === 8 || month === "aug"){
+            days = 31;
+          }else if (month === 9 || month === "sep"){
+            days = 30;
+          }else if (month === 10 || month === "octr"){
+            days = 31;
+          }else if (month === 11 || month === "nov"){
+            days = 30;
+          }else if (month === 12 || month === "dec"){
+            days = 31;
+          }else {
+            days = "invalid month";
+          }
+          
+         console.log(days);
+
+         let day= 0;
+switch (day){
+    case 0:
+        console.log("sunday");
+    break;
+    case 1:
+        console.log("monday");
+    break;
+    case 2:
+        console.log("tuesday");
+    break;
+    case 3:
+        console.log("wednesday");
+    break;
+    case 4:
+        console.log("thursday");
+    break;
+    case 5:
+        console.log("friday");
+    break;
+    case 6:
+        console.log("saturday");
+    break;
+}
+
+let x = 2;
+let y = 3;
+
+if (x<y){
+    console.log("correct");
+} else{
+    console.log("not correct");
+}
+
+let d = 10;
+if (d >= 4){
+    console.log("A grade");
+    }else if(d >=3 && d ==3){
+        console.log("B grade");
+    }else if(d==2){
+        console.log("C grade");
+    } else {
+        console.log("Fail");
+}
+
+    </script>
+</body>
+</html>
